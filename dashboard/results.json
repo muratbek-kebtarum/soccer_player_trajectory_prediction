@@ -5,5 +5,36 @@
     "seconds": 1.1879750061780214,
     "peak_cuda_mib": 42.4501953125
   },
-  "full_runs": []
+  "full_runs": [
+    {
+      "method": "velocity_circle",
+      "joint_coverage": 0.9541701604166795,
+      "mean_area_m2": 116.4456627516265,
+      "mean_error_m": 2.4136674448548536
+    },
+    {
+      "method": "linear_circle",
+      "joint_coverage": 0.9550025399817611,
+      "mean_area_m2": 44.74817916970138,
+      "mean_error_m": 1.5993918723261336
+    },
+    {
+      "method": "gru_circle",
+      "joint_coverage": 0.9550433429016181,
+      "mean_area_m2": 44.257546500027544,
+      "mean_error_m": 1.5513494306590079
+    },
+    {
+      "method": "gru_adaptive_circle",
+      "joint_coverage": 0.9513894414284286,
+      "mean_area_m2": 40.20050121286679,
+      "mean_error_m": 1.5513494306590079
+    },
+    {
+      "method": "gru_ellipse",
+      "joint_coverage": 0.9514526859542068,
+      "mean_area_m2": 39.617716678805536,
+      "mean_error_m": 1.5513494306590079
+    }
+  ]
 }
