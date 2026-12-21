@@ -1,0 +1,6 @@
+{
+  "seeds": [42, 123, 2026],
+  "epochs": 200,
+  "patience": null,
+  "batch_size": 128
+}

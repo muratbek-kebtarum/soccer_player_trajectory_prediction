@@ -1,0 +1,9 @@
+{
+  "pilot": {
+    "validation_nll": 5.984628176722192,
+    "validation_error_2s_m": 4.250564953301548,
+    "seconds": 1.1879750061780214,
+    "peak_cuda_mib": 42.4501953125
+  },
+  "full_runs": []
+}
