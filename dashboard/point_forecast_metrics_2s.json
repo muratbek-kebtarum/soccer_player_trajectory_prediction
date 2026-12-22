@@ -1,0 +1,33 @@
+{
+  "horizon_seconds": 2,
+  "test_windows": 163387,
+  "gru_seeds_averaged": 3,
+  "mae_rmse_basis": "Signed x and y displacement errors in metres, pooled across coordinates",
+  "r_squared_basis": "R-squared for displacement from the last observed position, averaged equally across x and y",
+  "metrics": [
+    {
+      "model": "constant_velocity",
+      "mae_m": 1.5316550420216417,
+      "rmse_m": 2.117844443944864,
+      "r_squared": 0.6921092791624792
+    },
+    {
+      "model": "linear_regression",
+      "mae_m": 1.0153604482182843,
+      "rmse_m": 1.3603892158938637,
+      "r_squared": 0.8724416588856327
+    },
+    {
+      "model": "original_gru",
+      "mae_m": 0.9842452386254438,
+      "rmse_m": 1.333602638816189,
+      "r_squared": 0.8774165371245598
+    },
+    {
+      "model": "extended_gru",
+      "mae_m": 0.8987200240932509,
+      "rmse_m": 1.2250398078272176,
+      "r_squared": 0.8964484621025978
+    }
+  ]
+}
