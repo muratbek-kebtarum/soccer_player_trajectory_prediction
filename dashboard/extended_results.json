@@ -1,0 +1,64 @@
+{
+  "horizon_seconds": 2,
+  "target_coverage": 0.95,
+  "seeds_averaged": 3,
+  "metrics": [
+    {
+      "region": "gru_adaptive_circle",
+      "windows": 163387,
+      "mean_error_m": {
+        "original": 1.5513494306590079,
+        "context": 1.4159416736924193,
+        "change": -0.13540775696658858
+      },
+      "joint_coverage": {
+        "original": 0.9513894414284286,
+        "context": 0.951838273546855,
+        "change": 0.0004488321184263899
+      },
+      "mean_area_m2": {
+        "original": 40.20050121286679,
+        "context": 33.57270187754636,
+        "change": -6.627799335320432
+      }
+    },
+    {
+      "region": "gru_circle",
+      "windows": 163387,
+      "mean_error_m": {
+        "original": 1.5513494306590079,
+        "context": 1.4159416736924193,
+        "change": -0.13540775696658858
+      },
+      "joint_coverage": {
+        "original": 0.9550433429016181,
+        "context": 0.955324883048631,
+        "change": 0.0002815401470128709
+      },
+      "mean_area_m2": {
+        "original": 44.257546500027544,
+        "context": 38.35141387217669,
+        "change": -5.906132627850852
+      }
+    },
+    {
+      "region": "gru_ellipse",
+      "windows": 163387,
+      "mean_error_m": {
+        "original": 1.5513494306590079,
+        "context": 1.4159416736924193,
+        "change": -0.13540775696658858
+      },
+      "joint_coverage": {
+        "original": 0.9514526859542068,
+        "context": 0.9518627552987692,
+        "change": 0.000410069344562336
+      },
+      "mean_area_m2": {
+        "original": 39.617716678805536,
+        "context": 32.97438902727879,
+        "change": -6.6433276515267465
+      }
+    }
+  ]
+}
